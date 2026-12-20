@@ -319,11 +319,11 @@ button {
   padding-block: 10px;
 }
 .nav__logo {
-  font: 400 18px "Archivo Black", "Arial Black", sans-serif;
+  font: 400 30px/1 "Mr Dafoe", cursive;
   text-decoration: none;
-  color: var(--paper);
-  background: var(--ink);
-  padding: 8px 12px;
+  color: #F6F1E7;
+  background: #FF48B0;
+  padding: 6px 12px 2px 10px;
   transform: rotate(-3deg);
   min-height: 44px;
   display: inline-flex;
@@ -334,7 +334,7 @@ button {
   margin: 0 2px;
 }
 .nav__logo:hover {
-  color: var(--paper);
+  color: #F6F1E7;
   transform: rotate(0);
 }
 .nav__links {

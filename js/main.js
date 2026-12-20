@@ -281,6 +281,15 @@
       p.qa.forEach(([q, ans]) => paras.push(`<p class="post__q">${esc(q)}</p><blockquote class="post__longquote">${esc(ans)}</blockquote>`));
     }
     (p.images || []).forEach(im => paras.push(`<figure class="post__fig"><img src="${esc(im.src)}" alt="${esc(im.alt)}" loading="lazy">${im.cap ? `<figcaption class="shot__cap">${esc(im.cap)}</figcaption>` : ''}</figure>`));
+    if (p.paper) {
+      const fn = t => esc(t).replace(/\[\^(\d+)\]/g, '<sup>$1</sup>');
+      const pp = p.paper;
+      paras.push(`<details class="fullpaper"><summary class="btn btn--solid">${esc(pp.label)}</summary><div class="fullpaper__doc">` +
+        `<p class="fullpaper__head">${esc(pp.head)}</p><h3 class="fullpaper__title">${esc(pp.title || p.title)}</h3>` +
+        pp.body.map(t => `<p>${fn(t)}</p>`).join('') +
+        `<h4 class="fullpaper__sub">Works Cited</h4>` + pp.cited.map(t => `<p class="fullpaper__cite">${esc(t)}</p>`).join('') +
+        `<h4 class="fullpaper__sub">Notes</h4><ol class="fullpaper__notes">${pp.notes.map(t => `<li>${esc(t)}</li>`).join('')}</ol></div></details>`);
+    }
     if (p.link) paras.push(`<p><a class="btn btn--solid" href="${esc(p.link.href)}" target="_blank" rel="noopener">${esc(p.link.label)}</a></p>`);
     $('#psBody').innerHTML = paras.join('');
     $('#psOlder').style.visibility = i < S.posts.length - 1 ? 'visible' : 'hidden';

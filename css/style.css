@@ -2336,3 +2336,9 @@ body.motion-off .title.is-in, body.motion-off .hero * {
 .fullpaper__cite{padding-left:2em;text-indent:-2em !important;margin-bottom:.4em !important}
 .fullpaper__notes{font-size:14px;line-height:1.5;padding-left:2em;margin:0}
 .fullpaper__doc sup{font-size:.65em;line-height:0}
+
+/* Thesis + excerpts on paper posts */
+.post__body blockquote.post__thesis{font:500 21px/1.5 Georgia,"Times New Roman",serif;font-style:italic;margin:4px 0 8px}
+.excerpts{border-top:2px solid var(--ink);padding-top:18px;margin-top:8px}
+.excerpts__label{font:700 12px "Space Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;opacity:.7;margin:0 0 14px}
+.excerpts__item{font:400 17px/1.6 Georgia,"Times New Roman",serif;margin:0 0 16px;padding-left:18px;border-left:3px solid #FF48B0}

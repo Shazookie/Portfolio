@@ -274,7 +274,8 @@
     cv.className = p.cover ? 'shot shot--hero has-img post__cover' : `shot shot--hero dots-${p.tint}`;
     cv.innerHTML = p.cover ? `<img src="${esc(p.cover)}" alt="${esc(p.coverAlt || '')}">` : '<span>[cover image]</span>';
     const paras = p.body.map(t => `<p>${esc(t)}</p>`);
-    if (p.quote) paras.splice(1, 0, `<blockquote>${esc(p.quote)}</blockquote>`);
+    if (p.quote) paras.splice(1, 0, `<blockquote${p.quotePlain ? ' class="post__longquote post__thesis"' : ''}>${esc(p.quote)}</blockquote>`);
+    if (p.excerpts) paras.push(`<div class="excerpts"><p class="excerpts__label">from the paper</p>${p.excerpts.map(t => `<p class="excerpts__item">${esc(t)}</p>`).join('')}</div>`);
     if (p.facts) paras.push(`<dl class="facts post__facts">${p.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`);
     if (p.qa) {
       if (p.qaHead) paras.push(`<h3 class="post__subhead">${esc(p.qaHead)}</h3>`);

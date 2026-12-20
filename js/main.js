@@ -94,7 +94,7 @@
   setBook(0);
 
   // Record crate
-  $('#crate').innerHTML = S.albums.map((a, i) => `<button class="sleeve sleeve--${a.color}" data-i="${i}" aria-label="${esc(a.title)} by ${esc(a.by)}"><span class="sleeve__disc" aria-hidden="true"></span>${a.img ? `<span class="sleeve__face has-img"><img src="${esc(a.img)}" alt="" loading="lazy"></span>` : `<span class="sleeve__face dots-${a.color}"><span class="sleeve__title">${esc(a.title)}</span><span class="sleeve__by">${esc(a.by)}</span></span>`}</button>`).join('');
+  $('#crate').innerHTML = S.albums.map((a, i) => `<button class="sleeve sleeve--${a.color}" data-i="${i}"${a.label ? ` style="--label:${esc(a.label)}"` : ''} aria-label="${esc(a.title)} by ${esc(a.by)}"><span class="sleeve__disc" aria-hidden="true"></span>${a.img ? `<span class="sleeve__face has-img"><img src="${esc(a.img)}" alt="" loading="lazy"></span>` : `<span class="sleeve__face dots-${a.color}"><span class="sleeve__title">${esc(a.title)}</span><span class="sleeve__by">${esc(a.by)}</span></span>`}</button>`).join('');
   const setAlbum = n => {
     $$('.sleeve').forEach((s, i) => { s.classList.toggle('is-on', i === n); s.setAttribute('aria-pressed', i === n); });
     const a = S.albums[n];

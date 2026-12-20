@@ -8,8 +8,8 @@ window.SITE = {
   email: "seamusmsommers@gmail.com",
   github: "https://github.com/Shazookie",
   linkedin: "https://www.linkedin.com/in/seamus-sommers-701701345",
-  resumePdf: "#",          // e.g. "assets/Seamus-Sommers-Resume.pdf"
-  resumeUpdated: "[Nov 2026]",
+  resumePdf: "assets/Seamus-Sommers-Resume.pdf",
+  resumeUpdated: "Dec 2026",
 
   marquee: ["HTML", "SCSS", "JavaScript", "C++", "R", "Bootstrap", "Leaflet", "Git", "AWS", "Jira", "Scrum", "IT support"],
 

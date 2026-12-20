@@ -196,21 +196,36 @@
     .observe($('#caseStudyMop'), { attributes: true, attributeFilter: ['hidden'] });
   $('#mopNext').onclick = () => { closeLayer(); setTimeout(() => openProject('bv', $('.pcard[data-id="bv"]')), 50); };
   $('#csNext').onclick = () => { closeLayer(); setTimeout(() => openProject('ieee', $('.pcard[data-id="ieee"]')), 50); };
-  // Brick Veteran kit switcher: tabs pick the kit, the small buttons flip render/real
+  // Brick Veteran kit switcher: tabs pick the kit, the small buttons flip v1 / final / real.
+  // It steps through the views on its own every 4s; switching kits keeps the same view.
   const kitCap = $('.kitsw__cap');
-  const showView = (panel, view) => {
+  const kitViews = ['v1', 'render', 'real'];
+  let kitView = 'real';
+  const kitPanel = () => $$('.kitsw__panel').find(p => !p.hidden);
+  const showView = view => {
+    kitView = view;
+    const panel = kitPanel();
     $$('.kitsw__stage img', panel).forEach(im => im.classList.toggle('is-on', im.dataset.view === view));
     $$('.kitsw__views button', panel).forEach(b => { const on = b.dataset.view === view; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on); });
     kitCap.textContent = $(`.kitsw__stage img[data-view="${view}"]`, panel).dataset.cap;
   };
-  $$('.kitsw__panel').forEach(panel => $$('.kitsw__views button', panel).forEach(b => b.onclick = () => showView(panel, b.dataset.view)));
+  let kitTimer = null, kitHover = false;
+  const kitTick = () => {
+    const sheet = $('#caseStudyBv');
+    if (sheet.hidden || kitHover || body.classList.contains('motion-off')) return;
+    showView(kitViews[(kitViews.indexOf(kitView) + 1) % kitViews.length]);
+  };
+  const kitRestart = () => { clearInterval(kitTimer); kitTimer = setInterval(kitTick, 4000); };
+  $$('.kitsw__views button').forEach(b => b.onclick = () => { showView(b.dataset.view); kitRestart(); });
   $$('.kitsw__tabs .chip').forEach(t => t.onclick = () => {
     $$('.kitsw__tabs .chip').forEach(x => { const on = x === t; x.classList.toggle('is-on', on); x.setAttribute('aria-selected', on); });
-    $$('.kitsw__panel').forEach(panel => {
-      panel.hidden = panel.dataset.kit !== t.dataset.kit;
-      if (!panel.hidden) showView(panel, $('.kitsw__views button.is-on', panel).dataset.view);
-    });
+    $$('.kitsw__panel').forEach(panel => { panel.hidden = panel.dataset.kit !== t.dataset.kit; });
+    showView(kitView); kitRestart();
   });
+  const kitStage = $('.kitsw');
+  kitStage.addEventListener('mouseenter', () => kitHover = true);
+  kitStage.addEventListener('mouseleave', () => kitHover = false);
+  kitRestart();
   $('#compareRange').addEventListener('input', e => $('#compare').style.setProperty('--reveal', e.target.value + '%'));
 
   // ---------- Blog ----------

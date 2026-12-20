@@ -30,7 +30,7 @@ window.SITE = {
   ],
 
   tools: [
-    { name: "Languages", color: "yellow", items: ["HTML", "CSS / SCSS", "JavaScript", "R", "6502 assembly", "VHDL", "[more]"] },
+    { name: "Languages", color: "yellow", items: ["HTML", "CSS / SCSS", "JavaScript", "R", "6502 assembly", "VHDL", "C++"] },
     { name: "Web", color: "pink", items: ["Bootstrap", "Leaflet", "Stripe", "Responsive design"] },
     { name: "Tools & process", color: "blue", items: ["Git & GitHub", "Jira", "Agile / Scrum", "Excel", "Google Workspace"] },
     { name: "Support", color: "yellow", items: ["Windows", "macOS", "TOPdesk", "Ad Astra", "Microsoft Teams"] }

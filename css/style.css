@@ -2283,3 +2283,6 @@ body.motion-off .title.is-in, body.motion-off .hero * {
   background:var(--yellow);color:#17162B;border:2px solid #17162B;box-shadow:3px 3px 0 #17162B;
   opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:10;white-space:normal;text-align:left}
 .joke:hover::after,.joke:focus-visible::after{opacity:1;transform:translateY(0)}
+.htlogo{margin:14px 0 0;display:flex;align-items:center;gap:14px}
+.htlogo img{width:96px;height:auto;flex:none}
+.htlogo .shot__cap{margin:0}

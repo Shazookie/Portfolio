@@ -2256,10 +2256,10 @@ body.motion-off .title.is-in, body.motion-off .hero * {
 .insfan__stage{position:relative;aspect-ratio:16/10;overflow:hidden;border:3px solid var(--ink);background:var(--tint-blue);
   -webkit-mask-image:linear-gradient(90deg,#000 70%,transparent 100%);mask-image:linear-gradient(90deg,#000 70%,transparent 100%)}
 .insfan__card{position:absolute;background:#fff;border:2px solid #17162B;box-shadow:5px 5px 0 rgba(23,22,43,.85);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
-.insfan__card--cover{left:5%;top:8%;width:34%;transform:rotate(-4deg);z-index:4}
-.insfan__card--s1{left:33%;top:10%;width:46%;transform:rotate(5deg);z-index:3}
-.insfan__card--s4{left:40%;top:40%;width:46%;transform:rotate(-3deg);z-index:2}
-.insfan__card--s7{left:52%;top:68%;width:46%;transform:rotate(8deg);z-index:1}
+.insfan__card--cover{left:4%;top:8%;width:32%;transform:rotate(-4deg);z-index:4}
+.insfan__card--s1{left:41%;top:8%;width:46%;transform:rotate(5deg);z-index:1}
+.insfan__card--s4{left:45%;top:39%;width:46%;transform:rotate(-3deg);z-index:2}
+.insfan__card--s7{left:50%;top:68%;width:46%;transform:rotate(8deg);z-index:3}
 .insfan:hover .insfan__card--s1{transform:translate(4%,-4%) rotate(7deg)}
 .insfan:hover .insfan__card--s4{transform:translate(6%,0) rotate(-1deg)}
 .insfan:hover .insfan__card--s7{transform:translate(6%,4%) rotate(10deg)}

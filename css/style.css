@@ -2173,10 +2173,13 @@ body.motion-off .title.is-in, body.motion-off .hero * {
 .sleeve__disc::before{content:"";position:absolute;inset:6px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 40deg,rgba(255,255,255,.16) 55deg,transparent 75deg 220deg,rgba(255,255,255,.1) 235deg,transparent 255deg)}
 .sleeve__disc::after{content:"";position:absolute;left:50%;top:50%;width:22%;height:3px;margin:-10px 0 0 -11%;background:rgba(23,22,43,.75);border-radius:2px;box-shadow:0 6px 0 rgba(23,22,43,.5),3px 18px 0 -1px rgba(23,22,43,.5)}
 .motion-off .sleeve.is-on .sleeve__disc{animation-play-state:paused}
-/* bookmark ribbons in each book's color, hanging out the bottom */
+/* bookmark ribbons in each book's color, hanging from the bottom edge */
 .cover{position:relative}
 .cover.has-img{overflow:visible}
-.cover::before{content:"";position:absolute;z-index:-1;bottom:-14px;left:16px;width:14px;height:44px;background:var(--accent,#FF48B0);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 8px),0 100%);transition:bottom .35s cubic-bezier(.2,.8,.2,1)}
-.cover:hover::before{bottom:-20px}
-.cover.is-on::before{bottom:-28px}
+.cover::before{content:"";position:absolute;z-index:3;top:calc(100% - 3px);left:16px;width:14px;height:21px;background:var(--accent,#FF48B0);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 7px),0 100%);transition:height .35s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.cover:hover::before{height:24px}
+.cover.is-on::before{height:34px}
+/* paperback binding along the left edge */
+.cover::after{content:"";position:absolute;z-index:2;top:0;bottom:0;left:0;width:14px;pointer-events:none;
+  background:linear-gradient(90deg,rgba(0,0,0,.45) 0,rgba(0,0,0,.15) 3px,rgba(255,255,255,.28) 5px,rgba(0,0,0,.22) 7px,rgba(0,0,0,.06) 10px,transparent 14px)}
 .shelf{padding-top:30px;padding-bottom:44px}

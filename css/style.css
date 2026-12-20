@@ -2173,23 +2173,24 @@ body.motion-off .title.is-in, body.motion-off .hero * {
 .sleeve__disc::before{content:"";position:absolute;inset:6px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 40deg,rgba(255,255,255,.16) 55deg,transparent 75deg 220deg,rgba(255,255,255,.1) 235deg,transparent 255deg)}
 .sleeve__disc::after{content:"";position:absolute;left:50%;top:50%;width:22%;height:3px;margin:-10px 0 0 -11%;background:rgba(23,22,43,.75);border-radius:2px;box-shadow:0 6px 0 rgba(23,22,43,.5),3px 18px 0 -1px rgba(23,22,43,.5)}
 .motion-off .sleeve.is-on .sleeve__disc{animation-play-state:paused}
-/* bookmark ribbons in each book's color, hanging from the bottom edge */
+/* bookmark ribbons in each book's color, peeking out the right side a quarter of the way up */
+.cover::before{content:"";position:absolute;z-index:3;left:calc(100% + 2px);top:calc(75% - 7px);width:14px;height:14px;background:var(--accent,#FF48B0);
+  clip-path:polygon(0 0,100% 0,calc(100% - 6px) 50%,100% 100%,0 100%);transform-origin:left center;transform:rotate(14deg);
+  transition:width .35s cubic-bezier(.2,.8,.2,1),left .35s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.cover:hover::before{width:20px}
+/* picked book: ribbon comes out past the page edge (2px border + 6px shadow) and hangs a bit longer */
+.cover.is-on{z-index:2}
+.cover.is-on::before{left:calc(100% + 8px);width:24px}
 .cover{position:relative}
 .cover.has-img{overflow:visible}
-.cover::before{content:"";position:absolute;z-index:3;top:calc(100% + 6px);left:16px;width:14px;height:18px;background:var(--accent,#FF48B0);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 7px),0 100%);transition:height .35s cubic-bezier(.2,.8,.2,1);pointer-events:none}
-.cover:hover::before{height:24px}
-.cover.is-on::before{height:34px}
 /* paperback binding along the left edge */
 .cover::after{content:"";position:absolute;z-index:2;top:0;bottom:0;left:0;width:14px;pointer-events:none;
   background:linear-gradient(90deg,rgba(0,0,0,.45) 0,rgba(0,0,0,.15) 3px,rgba(255,255,255,.28) 5px,rgba(0,0,0,.22) 7px,rgba(0,0,0,.06) 10px,transparent 14px)}
-.shelf{padding-top:30px;padding-bottom:44px}
+.shelf{padding-top:30px;padding-bottom:20px}
 
 /* no blue outline on the books; keyboard focus lifts the book instead */
 .cover:focus-visible{outline:none}
 .cover:focus-visible:not(.is-on){transform:translateY(-6px)}
-/* picked book: ribbon swings right but its top edge stays flat against the book */
-.cover::before{transform-origin:top left;transition:height .35s cubic-bezier(.2,.8,.2,1),transform .45s cubic-bezier(.2,.8,.2,1)}
-.cover.is-on::before{transform:skewX(22deg)}
 
 /* ring wear on the record sleeves, like a record has lived in them a while */
 .sleeve__face{overflow:hidden}
@@ -2199,8 +2200,6 @@ body.motion-off .title.is-in, body.motion-off .hero * {
   -webkit-mask-image:conic-gradient(from var(--wear-rot,20deg),#000 0deg,rgba(0,0,0,.35) 70deg,#000 140deg,rgba(0,0,0,.25) 210deg,#000 280deg,rgba(0,0,0,.5) 330deg,#000 360deg);
   mask-image:conic-gradient(from var(--wear-rot,20deg),#000 0deg,rgba(0,0,0,.35) 70deg,#000 140deg,rgba(0,0,0,.25) 210deg,#000 280deg,rgba(0,0,0,.5) 330deg,#000 360deg)}
 .sleeve__face::after{opacity:var(--wear,.8)}
-/* picked book: ribbon also slides right, and hangs a bit shorter */
-.cover.is-on::before{height:28px;transform:translateX(50px) skewX(12deg)}
 
 /* Mop Mania playable frame */
 .gameframe{position:relative;aspect-ratio:16/10;background:#000;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);overflow:hidden}

@@ -1,6 +1,8 @@
 // ============================================================
 //  SITE CONTENT: edit everything here. Anything in [brackets]
 //  is a spot for your info. The page builds itself from this.
+//  Spots still in [brackets] are hidden on the live page, and
+//  show up on their own once you fill them in.
 // ============================================================
 window.SITE = {
   email: "seamusmsommers@gmail.com",
@@ -60,15 +62,11 @@ window.SITE = {
       stack: ["Studio", "Part Designer", "Instructions", "Sourcing"], role: "Production Associate · kit designer", caseStudy: "caseStudyBv", storyLabel: "see the full build →",
       gallery: [{ src: "assets/img/bv-rp1.jpg", alt: "The Happy Fits record player" }, { src: "assets/img/bv-ch2.jpg", alt: "The Kartause build" }, { src: "assets/img/bv-kits.jpg", alt: "Both kits bagged with instructions" }],
       links: [] },
-    { id: "site", title: "This Site", status: "progress", year: "2026", shot: "[this page!]", tint: "pink",
+    { id: "site", title: "This Site", status: "progress", year: "2026", shot: "this page!", tint: "pink",
       blurb: "Built with Claude as my coding partner. I directed the design and content.",
       summary: "My portfolio, built with Claude (AI) writing most of the code while I picked the direction, content and every design call. Riso-print look with pop-art glitches, dark mode, and motion you can pause.",
       stack: ["HTML", "CSS", "JavaScript", "Claude"], role: "Design direction & content",
-      links: [{ label: "github ↗", href: "https://github.com/Shazookie" }] },
-    { id: "old", title: "[Older Project]", status: "archived", year: "[year]", shot: "[screenshot]", tint: "yellow",
-      blurb: "[One line about an older class project.]",
-      summary: "[A few sentences about it. Archived projects stay on the site but are hidden from the active list.]",
-      stack: ["[stack]"], role: "[role]", links: [] }
+      links: [{ label: "github ↗", href: "https://github.com/Shazookie" }] }
   ],
 
   posts: [

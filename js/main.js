@@ -19,6 +19,20 @@
   const rot = i => [-2, 1.5, -1, 2, -1.5, 1][i % 6];
   const tapes = ['rgba(255,232,0,.85)', 'rgba(255,72,176,.6)', 'rgba(0,120,191,.45)'];
 
+  // ---------- Hide spots still waiting on content ----------
+  // Anything that's only "[a bracketed note]" stays off the page until it's filled in.
+  const blank = v => typeof v === 'string' && /^\s*\[[^\]]*\]\s*$/.test(v);
+  S.photos = S.photos.filter(p => p.src);
+  S.scraps = S.scraps.filter(s => s.src || !blank(s.caption));
+  S.posts = S.posts.filter(p => !p.body.every(blank));
+  const hide = el => { if (el) el.style.display = 'none'; };
+  $$('main p, .sheet p').forEach(p => { if (blank(p.textContent)) hide(p.closest('.step') || p); });
+  if (S.photos.length < 2) hide($('.carousel__ctrl'));
+  if (!S.scraps.length) { hide($('#scraps')); hide($('#scraps').previousElementSibling); }
+  if (!S.resumePdf || S.resumePdf === '#') { hide($('#resumeUpdated').closest('p')); hide($('#resumeOpen').closest('.btns')); }
+  if (blank(S.resumeUpdated)) hide($('#resumeUpdated').closest('p'));
+  hide($('.paper__stamp'));
+
   // ---------- Fill in the simple bits ----------
   const marq = S.marquee.map(w => `${esc(w)}<i>✦</i>`).join('');
   $('#marquee').innerHTML = `<span>${marq}</span><span>${marq}</span>`;
@@ -137,7 +151,7 @@
   ];
   const matches = (p, q) => !q || [p.title, p.blurb, p.summary, p.role, ...p.stack].join(' ').toLowerCase().includes(q);
   function renderProjects() {
-    $('#projFilters').innerHTML = pFilters.map(f => `<button class="chip${f.id === pFilter ? ' is-on' : ''}" data-f="${f.id}" aria-pressed="${f.id === pFilter}">${f.label} <small>(${S.projects.filter(f.test).length})</small></button>`).join('');
+    $('#projFilters').innerHTML = pFilters.filter(f => f.id === 'active' || S.projects.some(f.test)).map(f => `<button class="chip${f.id === pFilter ? ' is-on' : ''}" data-f="${f.id}" aria-pressed="${f.id === pFilter}">${f.label} <small>(${S.projects.filter(f.test).length})</small></button>`).join('');
     $$('#projFilters .chip').forEach(c => c.onclick = () => { pFilter = c.dataset.f; renderProjects(); });
     const test = pFilters.find(f => f.id === pFilter).test;
     const shown = S.projects.filter(p => test(p) && matches(p, pQuery));

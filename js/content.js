@@ -96,7 +96,8 @@ window.SITE = {
     { title: "Now, Not Yet", by: "half•alive", color: "blue" },
     { title: "Vampire Weekend", by: "Vampire Weekend", color: "pink" },
     { title: "When We Were Friends", by: "The Backseat Lovers", color: "yellow" },
-    { title: "Marvin's Marvelous Mechanical Museum", by: "Tally Hall", color: "blue" }
+    { title: "Marvin's Marvelous Mechanical Museum", by: "Tally Hall", color: "blue" },
+    { title: "Cleopatra", by: "The Lumineers", color: "pink" }
   ],
 
   books: [

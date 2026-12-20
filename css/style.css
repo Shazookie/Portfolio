@@ -2003,8 +2003,13 @@ main.is-on {
     opacity: 0;
   }
 }
+/* paused motion: skip every animation to its end state (pausing froze entrance animations at invisible frame 0) */
 body.motion-off *, body.motion-off *::before, body.motion-off *::after {
-  animation-play-state: paused !important;
+  animation-duration: 0.001s !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001s !important;
+  transition-delay: 0s !important;
 }
 
 body.motion-off .title.is-in, body.motion-off .hero * {

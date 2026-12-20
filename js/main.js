@@ -73,6 +73,7 @@
   const tabs = [$('#tab-work'), $('#tab-self')];
   tabs.forEach(t => t.addEventListener('click', () => {
     tabs.forEach(x => { const on = x === t; x.classList.toggle('is-on', on); x.setAttribute('aria-selected', on); $('#' + x.getAttribute('aria-controls')).hidden = !on; });
+    if (typeof spy === 'function') { current = ''; spy(); }
   }));
   $('[role="tablist"]').addEventListener('keydown', e => {
     if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
@@ -321,8 +322,9 @@
     sections.forEach(s => { if (s.getBoundingClientRect().top <= mid) cur = s.dataset.section; });
     if (cur === current) return;
     current = cur;
-    navLinks.forEach(a => a.setAttribute('aria-current', a.dataset.nav === cur));
-    const active = navLinks.find(a => a.dataset.nav === cur);
+    const onTab = a => !a.dataset.tab || $('#' + a.dataset.tab).classList.contains('is-on');
+    navLinks.forEach(a => a.setAttribute('aria-current', a.dataset.nav === cur && onTab(a)));
+    const active = navLinks.find(a => a.dataset.nav === cur && onTab(a));
     if (active) active.scrollIntoView({ block: 'nearest', inline: 'center' });
   }
   let queued = false;
@@ -356,14 +358,12 @@
     origin();
     main.classList.add('is-off');
     setTimeout(() => {
-      root.style.scrollBehavior = 'auto';
-      scrollTo(0, y);
-      root.style.scrollBehavior = '';
+      scrollTo({ top: y, behavior: 'instant' });
       origin();
       main.classList.remove('is-off'); void main.offsetWidth; main.classList.add('is-on');
       const fl = $('#crtFlash'); fl.classList.remove('is-on'); void fl.offsetWidth; fl.classList.add('is-on');
       spy();
-      setTimeout(() => { main.classList.remove('is-on'); main.style.transformOrigin = ''; busy = false; }, 320);
+      setTimeout(() => { main.classList.remove('is-on'); main.style.transformOrigin = ''; busy = false; current = ''; spy(); }, 320);
     }, 250);
   }
   document.addEventListener('click', e => {
@@ -372,6 +372,7 @@
     const id = a.getAttribute('href').slice(1);
     if (!id || !document.getElementById(id)) return;
     e.preventDefault();
+    if (a.dataset.tab) $('#' + a.dataset.tab).click();
     jump(id);
   });
 

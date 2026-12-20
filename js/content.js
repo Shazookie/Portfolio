@@ -92,12 +92,12 @@ window.SITE = {
   photos: [{ src: "assets/img/portrait.jpg", alt: "Seamus smiling outdoors at dusk" }, "[racing the steeple]", "[Gaming, Austria]", "[XC team photo]"],
 
   albums: [
-    { title: "What Could Be Better", by: "The Happy Fits", color: "yellow" },
-    { title: "Now, Not Yet", by: "half•alive", color: "blue" },
-    { title: "Vampire Weekend", by: "Vampire Weekend", color: "pink" },
-    { title: "When We Were Friends", by: "The Backseat Lovers", color: "yellow" },
-    { title: "Marvin's Marvelous Mechanical Museum", by: "Tally Hall", color: "blue" },
-    { title: "Cleopatra", by: "The Lumineers", color: "pink" }
+    { title: "What Could Be Better", by: "The Happy Fits", color: "yellow", img: "assets/img/album-happyfits.jpg" },
+    { title: "Now, Not Yet", by: "half•alive", color: "blue", img: "assets/img/album-halfalive.jpg" },
+    { title: "Vampire Weekend", by: "Vampire Weekend", color: "pink", img: "assets/img/album-vampire.jpg" },
+    { title: "When We Were Friends", by: "The Backseat Lovers", color: "yellow", img: "assets/img/album-backseat.jpg" },
+    { title: "Marvin's Marvelous Mechanical Museum", by: "Tally Hall", color: "blue", img: "assets/img/album-tally.jpg" },
+    { title: "Cleopatra", by: "The Lumineers", color: "pink", img: "assets/img/album-cleopatra.jpg" }
   ],
 
   books: [

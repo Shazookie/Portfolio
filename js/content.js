@@ -14,7 +14,7 @@ window.SITE = {
   jobs: [
     { title: "ITS Helpdesk Technician", org: "Dynamic Campus · Steubenville, OH", dates: "Sep 2025 – present",
       desc: "Hardware, software and network support for students and staff across campus, and explaining the fix so it sticks. [Add a number: tickets per week or users supported.]",
-      tags: ["Ticketing", "Troubleshooting", "Windows & macOS", "Customer support"] },
+      tags: ["TOPdesk", "Troubleshooting", "Windows & macOS", "Customer support"] },
     { title: "Assistant PM & Front-end Dev", org: "Honey Tracker capstone · Franciscan", dates: "[2026 – 2027]",
       desc: "Run weekly scrums in Jira and back up the team lead. Built 11 of the app's 17 pages and most of its look and feel.",
       tags: ["Jira", "Scrum", "HTML/SCSS", "Bootstrap", "Leaflet"] },
@@ -24,7 +24,7 @@ window.SITE = {
     { title: "Manufacturing Worker", org: "Brick Veteran · Wauwatosa, WI", dates: "Summers 2025–2026",
       desc: "Sorted and packed parts for Brick Veteran's LEGO replicas of military jets, choppers and tanks. Learned Studio and Part Designer there, and with my boss's permission designed two kits of my own, from design and instructions to ordering parts and bagging.",
       tags: ["Operations", "Studio", "Part Designer"] },
-    { title: "Team Captain", org: "Franciscan Cross Country · NCAA D3", dates: "[2025 – present]",
+    { title: "Team Captain", org: "Franciscan Cross Country · NCAA D3", dates: "2025 & 2026 seasons",
       desc: "Captain for two years: lead early practices, mentor younger runners, and keep the team pointed at a PAC title. School record holder in the 3000m steeplechase (9:42).",
       tags: ["Leadership", "Mentoring"] }
   ],
@@ -33,7 +33,7 @@ window.SITE = {
     { name: "Languages", color: "yellow", items: ["HTML", "CSS / SCSS", "JavaScript", "R", "6502 assembly", "VHDL", "[more]"] },
     { name: "Web", color: "pink", items: ["Bootstrap", "Leaflet", "Stripe", "Responsive design"] },
     { name: "Tools & process", color: "blue", items: ["Git & GitHub", "Jira", "Agile / Scrum", "Excel", "Google Workspace"] },
-    { name: "Support", color: "yellow", items: ["Windows", "macOS", "[ticketing system]", "[Active Directory?]"] }
+    { name: "Support", color: "yellow", items: ["Windows", "macOS", "TOPdesk", "Ad Astra", "Microsoft Teams"] }
   ],
 
   // status: "shipped" | "progress" | "archived". caseStudy: "<sheet id>" adds a button in the pop-up that opens that full page; gallery: images shown in the pop-up.

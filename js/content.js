@@ -64,7 +64,7 @@ window.SITE = {
       links: [] },
     { id: "rattaxi", title: "RAT TAXI", status: "progress", year: "2026", shot: "Driving the rat taxi through Drainville at night", img: "assets/img/rt-drive.jpg", tint: "pink",
       blurb: "A 3D browser game where you drive a rat's taxi: drift, chain fares and pay off the mob.",
-      summary: "My own 3D driving game, built with Claude as my coding partner while I designed the gameplay, cities, characters and story. You drive a cab through a rat city at night, drifting through tight turns and chaining fares back to back for bigger payouts, then spend the cash on garage upgrades. There's free roam and a story mode about a tough rat from the Bronks working off his taxi and his debt to the rat mob. Still in progress, with more cities and chapters on the way. Inspired by the game-jam game Rat Taxi on itch.io.",
+      summary: "My own 3D driving game, built with Claude as my coding partner while I designed the gameplay, cities, characters and story. You drive a cab through a rat city at night, drifting through tight turns and chaining fares back to back for bigger payouts, then spend the cash on garage upgrades. There's free roam and a story mode about a tough rat from the Bronks working off his taxi and his debt to the rat mob. Still in progress, with more cities and chapters on the way. Inspired by Louie Zong's album RAT TAXI.",
       stack: ["JavaScript", "three.js", "Web Audio", "Claude"], role: "Game design & direction",
       gallery: [{ src: "assets/img/rt-drive.jpg", alt: "Free roam: the taxi driving past a park at night" }, { src: "assets/img/rt-menu.jpg", alt: "The garage menu with cities and upgrades" }],
       links: [{ label: "play it ↗", href: "rat-taxi/" }] },

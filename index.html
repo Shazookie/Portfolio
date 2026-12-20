@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seamus Sommers</title>
+<meta name="description" content="Seamus Sommers: CS senior at Franciscan University. Front-end developer, data analyst, steeplechaser.">
+<script>try{var t=localStorage.getItem('ss-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Mr+Dafoe&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<!-- ============ TOP MENU ============ -->
+<header class="nav" id="nav">
+  <a href="#home" class="nav__logo" aria-label="Back to top">SS<span>·</span>01</a>
+  <nav aria-label="Sections" class="nav__links">
+    <a href="#about" data-nav="about">About</a>
+    <a href="#experience" data-nav="experience">Experience</a>
+    <a href="#projects" data-nav="projects">Projects</a>
+    <a href="#blog" data-nav="blog">Blog</a>
+    <a href="#resume" data-nav="resume">Resume</a>
+  </nav>
+  <div class="nav__tools">
+    <button class="icon" id="motionBtn" aria-pressed="false" aria-label="Pause motion" title="Pause motion">
+      <svg class="i-pause" aria-hidden="true" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+      <svg class="i-play" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z"/></svg>
+    </button>
+    <button class="icon" id="themeBtn" aria-label="Switch light or dark" title="Light / dark">
+      <svg class="i-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home" data-section="home">
+  <div class="hero__media" aria-hidden="true">
+    <video id="bgVideo" autoplay muted loop playsinline preload="auto" data-bg="2"><source src="assets/bg2.mp4" type="video/mp4"></video>
+  </div>
+  <div class="hero__inner">
+    <p class="sticker sticker--yellow hero__kicker">a portfolio by a CS senior · Franciscan '27</p>
+    <h1 class="sr-only">Seamus Sommers</h1>
+    <svg class="signature" viewBox="0 0 900 230" aria-hidden="true">
+      <text x="450" y="165" text-anchor="middle" textLength="840" lengthAdjust="spacingAndGlyphs">Seamus Sommers</text>
+    </svg>
+    <p class="hero__line">Code by day. Miles by afternoon. Books by night.</p>
+    <nav class="hero__btns" aria-label="Jump to">
+      <a href="#about" class="pop pop--yellow" data-text="About Me" style="--r:-2deg"><span class="pop__face">About Me</span></a>
+      <a href="#experience" class="pop pop--pink" data-text="Experience" style="--r:1.5deg"><span class="pop__face">Experience</span></a>
+      <a href="#projects" class="pop pop--blue" data-text="Projects" style="--r:-1deg"><span class="pop__face">Projects</span></a>
+    </nav>
+    <p class="hero__status"><span class="dot" aria-hidden="true"></span>Looking for a rotational IT program or a client-facing tech role · May 2027</p>
+  </div>
+  <div class="hero__reel" role="group" aria-label="Background video">
+    <span>now playing</span>
+    <button data-bg="2" aria-pressed="true">code</button>
+    <button data-bg="1" aria-pressed="false">vinyl</button>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee"></div></div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about" data-section="about">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 class="title" data-text="About me"><span class="title__num">01</span>About me</h2>
+      <div class="tabs" role="tablist" aria-label="About sections">
+        <button role="tab" class="chip is-on" id="tab-work" aria-selected="true" aria-controls="panel-work">the work</button>
+        <button role="tab" class="chip" id="tab-self" aria-selected="false" aria-controls="panel-self">myself</button>
+      </div>
+    </div>
+
+    <div role="tabpanel" id="panel-work" aria-labelledby="tab-work" class="tabpanel">
+      <div class="split">
+        <p class="lede">CS senior at Franciscan University (B.S., May 2027). I build front-ends, dig into data, and like explaining tech to the people who use it. Looking for a rotational IT program or a client-facing tech role.</p>
+        <div class="card card--tape" style="--r:1.5deg">
+          <p class="label">Education</p>
+          <p class="card__big">Franciscan University</p>
+          <p>B.S. Computer Science · May 2027<br>GPA 3.89 · Dean's List<br>Study abroad: Gaming, Austria · Spring 2025</p>
+          <div class="tags">
+            <span class="tag">Software Engineering</span><span class="tag">Operating Systems</span><span class="tag">Computer Architecture</span><span class="tag">[more coursework]</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subhead">Toolstack</h3>
+      <div class="tools" id="tools"></div>
+
+      <div class="cert">
+        <h3 class="subhead subhead--inline">Certified</h3>
+        <a href="#" class="cert__badge">
+          <span class="cert__seal" aria-hidden="true">AWS</span>
+          <span><strong>AWS Certified Cloud Practitioner</strong><br><small>[year] · view on Credly ↗</small></span>
+        </a>
+        <span class="muted"><em>working on: [next cert]…</em></span>
+      </div>
+    </div>
+
+    <div role="tabpanel" id="panel-self" aria-labelledby="tab-self" class="tabpanel" hidden>
+      <div class="split split--center">
+        <div class="carousel">
+          <div class="card card--tape card--tape-pink carousel__frame" style="--r:-2deg">
+            <div class="carousel__track" id="photoTrack"></div>
+          </div>
+          <div class="carousel__ctrl">
+            <button class="icon" id="photoPrev" aria-label="Previous photo"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <span id="photoCount">photo 1 of 4</span>
+            <button class="icon" id="photoNext" aria-label="Next photo"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </div>
+        <div class="stack">
+          <p class="lede">[A few sentences in your own words: where you're from (Milwaukee), what you do for fun, what you care about.]</p>
+          <div class="record">
+            <div class="record__badge"><small>SCHOOL RECORD</small><strong>9:42</strong><small>3000M STEEPLE</small></div>
+            <ul class="record__list">
+              <li><strong>XC captain</strong>, two years</li>
+              <li>NCAA D3 · PAC</li>
+              <li>currently training for: <strong>[next race]</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subhead">On the shelf <span class="sticker sticker--pink">click a cover</span></h3>
+      <div class="shelf" id="shelf"></div>
+      <p class="shelf__now" id="shelfNow" aria-live="polite"></p>
+
+      <h3 class="subhead">Scrapbook <span class="sticker sticker--yellow">scroll sideways · click to enlarge</span></h3>
+      <div class="strip" id="scraps"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience" data-section="experience">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 class="title" data-text="Experience"><span class="title__num">02</span>Experience</h2>
+      <span class="sticker sticker--yellow">tap a row to open it</span>
+    </div>
+    <div class="jobs" id="jobs"></div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects" data-section="projects">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 class="title" data-text="The work"><span class="title__num">03</span>The work</h2>
+      <p class="muted">Class, client, research and just-for-fun projects. Click a card to open it.</p>
+    </div>
+    <div class="filterbar">
+      <div class="chips" id="projFilters" role="group" aria-label="Filter projects"></div>
+      <label class="search">search projects
+        <input type="search" id="projSearch" placeholder="try “leaflet” or “game”" autocomplete="off">
+      </label>
+    </div>
+    <div class="cards" id="projCards"></div>
+    <p class="empty" id="projEmpty" hidden></p>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section class="section" id="blog" data-section="blog">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 class="title" data-text="The blog"><span class="title__num">04</span>The blog</h2>
+      <p class="muted">Notes, essays, and build logs.</p>
+    </div>
+    <div class="filterbar">
+      <div class="chips" id="postTags" role="group" aria-label="Filter posts by tag"></div>
+      <label class="search">search posts
+        <input type="search" id="postSearch" placeholder="search" autocomplete="off">
+      </label>
+    </div>
+    <div class="posts" id="posts"></div>
+    <p class="empty" id="postEmpty" hidden>no posts match. clear the search or pick #all.</p>
+  </div>
+</section>
+
+<!-- ============ RESUME ============ -->
+<section class="section" id="resume" data-section="resume">
+  <div class="wrap"><div class="split split--center">
+    <div class="stack">
+      <h2 class="title title--fit" data-text="Resume"><span class="title__num">05</span>Resume</h2>
+      <p class="lede">The one-page version. Updated <span id="resumeUpdated"></span>.</p>
+      <div class="btns">
+        <a class="btn btn--solid" id="resumeOpen" href="#" target="_blank" rel="noopener">open resume ↗</a>
+        <a class="btn" id="resumeDl" href="#" download>download .pdf</a>
+      </div>
+      <div class="contact">
+        <p class="label">Say hi</p>
+        <a id="mailLink" href="#"></a>
+        <a id="liLink" href="#" target="_blank" rel="noopener">linkedin ↗</a>
+        <a id="ghLink" href="#" target="_blank" rel="noopener">github ↗</a>
+      </div>
+    </div>
+    <div class="paper" aria-hidden="true">
+      <span class="paper__name">Seamus Sommers</span>
+      <span class="bar bar--ink" style="width:70%"></span>
+      <span class="bar" style="width:100%"></span><span class="bar" style="width:92%"></span><span class="bar" style="width:96%"></span>
+      <span class="bar bar--blue" style="width:40%"></span>
+      <span class="bar" style="width:100%"></span><span class="bar" style="width:88%"></span><span class="bar" style="width:94%"></span>
+      <span class="bar bar--blue" style="width:34%"></span>
+      <span class="bar" style="width:97%"></span><span class="bar" style="width:80%"></span>
+      <span class="paper__stamp">[resume preview]</span>
+    </div>
+  </div></div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <span>© 2026 Seamus Sommers · printed with care</span>
+  <span class="footer__motto">[optional motto]</span>
+  <span class="footer__links"><a id="fGh" href="#">github</a><a id="fLi" href="#">linkedin</a><a id="fMail" href="#">email</a></span>
+</footer>
+
+<!-- ============ OVERLAYS ============ -->
+<div class="modal" id="projModal" hidden>
+  <button class="modal__scrim" data-close aria-label="Close"></button>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="pmTitle" tabindex="-1">
+    <div class="modal__top"><span class="stamp" id="pmStamp"></span><button class="icon" data-close aria-label="Close project"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <h2 class="modal__title" id="pmTitle"></h2>
+    <p id="pmSummary"></p>
+    <div class="mgallery" id="pmGallery" hidden></div>
+    <dl class="facts"><dt>Stack</dt><dd id="pmStack"></dd><dt>Role</dt><dd id="pmRole"></dd><dt>Year</dt><dd id="pmYear"></dd></dl>
+    <div class="btns" id="pmLinks"></div>
+  </div>
+</div>
+
+<div class="sheet" id="caseStudy" hidden>
+  <div class="sheet__box" role="dialog" aria-modal="true" aria-labelledby="csTitle" tabindex="-1">
+    <div class="sheet__bar"><button class="navback" data-close>← all projects</button><button class="icon" data-close aria-label="Close case study"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="wrap stack stack--lg">
+      <p class="sticker sticker--yellow">case study · senior capstone</p>
+      <h2 class="title title--xl" id="csTitle" data-text="Honey Tracker">Honey Tracker</h2>
+      <p class="lede">A web app that traces a jar of honey back to its farm and hives.</p>
+      <dl class="meta">
+        <div><dt>My role</dt><dd>Assistant PM · front-end dev</dd></div>
+        <div><dt>Team</dt><dd>Team of five, led by Anastasia</dd></div>
+        <div><dt>Client</dt><dd>Mr. Gallic</dd></div>
+        <div><dt>Year</dt><dd>2026–27</dd></div>
+        <div><dt>Stack</dt><dd>HTML · SCSS · Bootstrap · JS · Leaflet · Stripe</dd></div>
+      </dl>
+      <div class="btns"><a class="btn btn--solid" href="http://78.138.0.18" target="_blank" rel="noopener">visit the live site ↗</a><a class="btn" href="https://github.com/jimenezeljay/Honey-Tracer-Project" target="_blank" rel="noopener">see the repo ↗</a></div>
+      <div class="shot shot--hero has-img"><img src="assets/img/ht-live.jpg" alt="Honey Tracker home page with the live hive map"></div>
+      <div class="split">
+        <div class="step"><p class="step__num">01</p><h3>The problem</h3><p>Shoppers have no easy way to tell where a jar of honey really came from. Our client, Mr. Gallic, wanted a site where you scan the QR code on a jar and see its farm, hives and nearby flowers, and where beekeepers can register hives, print labels and sell their honey. His rules: build trust instead of fear, and keep every screen under 22 words.</p></div>
+        <div class="step"><p class="step__num">02</p><h3>What I built</h3><ul><li>11 of the site's 17 pages</li><li>Most of the look and feel, with Eljay</li><li>Weekly scrums and Jira as assistant PM</li><li>Hive maps that blur exact locations to protect keepers' spots</li><li>Coded with Claude: I made the design calls and reviewed every change (56 of 57 commits co-authored)</li></ul></div>
+      </div>
+      <div class="step">
+        <p class="step__num">03</p><h3>Wireframe vs. final</h3>
+        <div class="compare" id="compare" style="--reveal:50%">
+          <div class="compare__wire has-img"><img src="assets/img/ht-wire.jpg" alt="September wireframe of the home page"></div>
+          <div class="compare__final has-img"><img src="assets/img/ht-live.jpg" alt="The live home page today"></div>
+          <div class="compare__line" aria-hidden="true"></div>
+        </div>
+        <label class="range">drag to compare the wireframe and the final<input type="range" id="compareRange" min="0" max="100" value="50"></label>
+      </div>
+      <div class="split">
+        <div class="step"><p class="step__num">04</p><h3>What I'd do differently</h3><p>Stay in contact with the team more. We all got busy with other classes, but taking five minutes could unblock someone: a PR that needed approving, an email to Mr. Gallic, a task nobody was assigned yet. I used our GroupMe a lot, but I shouldn't have been so hesitant to text the team whenever something was in the works. Even just an update can be good motivation or a reminder.</p></div>
+        <div class="duo"><figure style="margin:0"><div class="shot has-img" style="--r:-2deg"><img src="assets/img/ht-market.jpg" alt="Marketplace page with filters and honey cards"></div><figcaption class="shot__cap">Marketplace</figcaption></figure><figure style="margin:18px 0 0"><div class="shot has-img" style="--r:2deg"><img src="assets/img/ht-ab.jpg" alt="Two home page layouts, A and B, with A chosen"></div><figcaption class="shot__cap">Built both layouts; the client picked A</figcaption></figure></div>
+      </div>
+      <div class="sheet__end"><button class="navback" data-close>← all projects</button><button class="navback" id="csNext">next: IEEE FIE paper →</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="sheet" id="caseStudyBv" hidden>
+  <div class="sheet__box" role="dialog" aria-modal="true" aria-labelledby="bvTitle" tabindex="-1">
+    <div class="sheet__bar"><button class="navback" data-close>← all projects</button><button class="icon" data-close aria-label="Close Brick Veteran page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="wrap stack stack--lg">
+      <p class="sticker sticker--pink">passion project · brick veteran</p>
+      <h2 class="title title--xl" id="bvTitle" data-text="Brick Veteran">Brick Veteran</h2>
+      <p class="lede">Two LEGO kits I designed start to finish: one of my favorite albums and one of my favorite churches.</p>
+      <dl class="meta">
+        <div><dt>My role</dt><dd>Manufacturing worker · kit designer</dd></div>
+        <div><dt>Company</dt><dd>Brick Veteran</dd></div>
+        <div><dt>Year</dt><dd>2025–26</dd></div>
+        <div><dt>Tools</dt><dd>Studio · Part Designer</dd></div>
+      </dl>
+      <div class="shot shot--hero has-img"><img src="assets/img/bv-builds.jpg" alt="The finished record player and Kartause builds side by side"></div>
+      <div class="split">
+        <div class="step"><p class="step__num">01</p><h3>The company</h3><p>Brick Veteran makes high-quality LEGO replicas of military equipment: jets, planes, choppers and tanks. My time there taught me Studio and Part Designer and gave me a passion for designing.</p></div>
+        <div class="step"><p class="step__num">02</p><h3>What I did</h3><p>With my boss's permission, I took on a passion project and did it all:</p><ul><li>Designed both builds in Studio and Part Designer</li><li>Made the instructions</li><li>Ordered the parts</li><li>Got the graphics and helped print the parts</li><li>Bagged the finished kits</li></ul></div>
+      </div>
+      <div class="step">
+        <p class="step__num">03</p><h3>The kits</h3>
+        <div class="bvgal">
+          <figure class="bvgal__item"><div class="shot has-img"><img src="assets/img/bv-rp1.jpg" alt="The Happy Fits record player build" loading="lazy"></div><figcaption class="shot__cap">The Happy Fits record player</figcaption></figure>
+          <figure class="bvgal__item"><div class="shot has-img"><img src="assets/img/bv-rp2.jpg" alt="The record player from the front" loading="lazy"></div><figcaption class="shot__cap">Record player, front</figcaption></figure>
+          <figure class="bvgal__item"><div class="shot has-img"><img src="assets/img/bv-ch1.jpg" alt="The Kartause build from the front" loading="lazy"></div><figcaption class="shot__cap">The Kartause</figcaption></figure>
+          <figure class="bvgal__item"><div class="shot has-img"><img src="assets/img/bv-ch2.jpg" alt="The Kartause build from an angle" loading="lazy"></div><figcaption class="shot__cap">Kartause, with its courtyard</figcaption></figure>
+          <figure class="bvgal__item bvgal__item--wide"><div class="shot has-img"><img src="assets/img/bv-kits.jpg" alt="Both kits bagged with their instruction booklets" loading="lazy"></div><figcaption class="shot__cap">Bagged with the instructions, ready to ship</figcaption></figure>
+        </div>
+      </div>
+      <div class="sheet__end"><button class="navback" data-close>← all projects</button><button class="navback" id="bvNext">next: Honey Tracker case study →</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="sheet" id="postSheet" hidden>
+  <div class="sheet__box" role="dialog" aria-modal="true" aria-labelledby="psTitle" tabindex="-1">
+    <div class="sheet__bar"><button class="navback" data-close>← the blog</button><button class="icon" data-close aria-label="Close post"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <article class="wrap wrap--read stack stack--lg">
+      <h2 class="title title--post" id="psTitle"></h2>
+      <p class="lede"><em id="psDeck"></em></p>
+      <p class="post__meta" id="psMeta"></p>
+      <div class="shot shot--hero" id="psCover"><span>[cover image]</span></div>
+      <div class="post__body" id="psBody"></div>
+      <div class="sheet__end"><button class="navback" id="psOlder">← earlier</button><button class="navback" id="psNewer">later →</button></div>
+    </article>
+  </div>
+</div>
+
+<div class="modal" id="lightbox" hidden>
+  <button class="modal__scrim modal__scrim--zoom" data-close aria-label="Close"></button>
+  <div class="modal__box modal__box--photo" role="dialog" aria-modal="true" aria-labelledby="lbCap" tabindex="-1">
+    <div class="shot shot--big" id="lbShot"><span id="lbLabel"></span></div>
+    <div class="carousel__ctrl">
+      <button class="icon" id="lbPrev" aria-label="Previous picture"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <span id="lbCap"></span>
+      <span class="row"><button class="icon" id="lbNext" aria-label="Next picture"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button><button class="icon" data-close aria-label="Close picture"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span>
+    </div>
+  </div>
+</div>
+
+<div class="crt-flash" id="crtFlash" aria-hidden="true"></div>
+
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

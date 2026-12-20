@@ -2232,3 +2232,13 @@ body.motion-off .title.is-in, body.motion-off .hero * {
   .tline__item{padding-top:0}
   .tline__item::before{left:-34px;top:2px}
 }
+
+/* Brick Veteran: render-to-real rows, build video, instruction sheet */
+.bvgal--sq .bvgal__item .shot.has-img{aspect-ratio:1/1;background:#fff}
+.bvgal--3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:600px){.bvgal--3{grid-template-columns:1fr}}
+.bvvid{max-width:720px;width:100%;margin:0 auto}
+.bvvid .shot.has-img{aspect-ratio:auto;background:#e9e9e9}
+.bvvid video{display:block;width:100%;height:auto}
+.bvsheet{display:block;aspect-ratio:auto !important;background:#fff}
+.bvsheet img{display:block;width:100%;height:auto;object-fit:contain}

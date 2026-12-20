@@ -378,6 +378,7 @@
     motionBtn.setAttribute('aria-pressed', off);
     motionBtn.setAttribute('aria-label', off ? 'Play motion' : 'Pause motion');
     off ? video.pause() : video.play().catch(() => {});
+    $$('.bvvid video').forEach(v => off ? v.pause() : v.play().catch(() => {}));
     store.set('ss-motion', off ? 'off' : 'on');
   };
   motionBtn.onclick = () => setMotion(!body.classList.contains('motion-off'));

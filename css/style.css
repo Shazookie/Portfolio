@@ -2275,3 +2275,11 @@ body.motion-off .title.is-in, body.motion-off .hero * {
 @media (max-width:700px){.insrow{grid-template-columns:1fr}}
 .bvbagged{max-width:560px;width:100%;margin:8px auto 0}
 .bvbagged .shot__cap{text-align:center}
+
+/* hover/focus note explaining the No Instructions joke */
+.joke{position:relative;white-space:nowrap;text-decoration:underline dotted;text-underline-offset:3px;cursor:help;outline:none}
+.joke::after{content:attr(data-tip);position:absolute;left:0;bottom:calc(100% + 10px);transform:translateY(4px);
+  width:max-content;max-width:min(280px,80vw);padding:8px 10px;font:400 13px/1.4 "Space Mono",ui-monospace,monospace;font-style:normal;
+  background:var(--yellow);color:#17162B;border:2px solid #17162B;box-shadow:3px 3px 0 #17162B;
+  opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:10;white-space:normal;text-align:left}
+.joke:hover::after,.joke:focus-visible::after{opacity:1;transform:translateY(0)}

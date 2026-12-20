@@ -84,7 +84,7 @@
   // Bookshelf
   let book = -1;
   const bookHint = '<span class="muted">pick a book to see what it is</span>';
-  $('#shelf').innerHTML = S.books.map((b, i) => `<button class="cover cover--${b.color}${b.img ? ' has-img' : ''}" data-i="${i}"${b.accent ? ` style="--accent:${esc(b.accent)}"` : ''} aria-label="${esc(b.title)} by ${esc(b.by)}">${b.img ? `<img src="${esc(b.img)}" alt="" loading="lazy">` : `<span>${esc(b.short)}</span>`}</button>`).join('');
+  $('#shelf').innerHTML = S.books.map((b, i) => `<button class="cover cover--${b.color}${b.img ? ' has-img' : ''}" data-i="${i}" style="${b.accent ? `--accent:${esc(b.accent)};` : ''}${b.spine ? `--spine:${esc(b.spine)};` : ''}" aria-label="${esc(b.title)} by ${esc(b.by)}">${b.img ? `<img src="${esc(b.img)}" alt="" loading="lazy">` : `<span>${esc(b.short)}</span>`}</button>`).join('');
   const setBook = n => {
     if (n === book) n = -1; // pressing the open book again puts it back
     book = n;

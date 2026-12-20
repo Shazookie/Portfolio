@@ -101,11 +101,11 @@ window.SITE = {
   ],
 
   books: [
-    { title: "Don Quixote", by: "Miguel de Cervantes", short: "Quixote", accent: "#7A9A45", color: "blue", img: "assets/img/book-quixote.jpg" },
-    { title: "The Screwtape Letters", by: "C.S. Lewis", short: "Screwtape", accent: "#B8955A", color: "pink", img: "assets/img/book-screwtape.jpg" },
-    { title: "The Brothers Karamazov", by: "Fyodor Dostoevsky", short: "Brothers K.", accent: "#C8102E", color: "blue", img: "assets/img/book-karamazov.jpg" },
-    { title: "Utopia", by: "Thomas More", short: "Utopia", accent: "#8DAFC0", color: "yellow", img: "assets/img/book-utopia.jpg" },
-    { title: "The Consolation of Philosophy", by: "Boethius", short: "Consolation", accent: "#C59360", color: "pink", img: "assets/img/book-consolation.jpg" }
+    { title: "Don Quixote", by: "Miguel de Cervantes", short: "Quixote", spine: "#163A3B", accent: "#7A9A45", color: "blue", img: "assets/img/book-quixote.jpg" },
+    { title: "The Screwtape Letters", by: "C.S. Lewis", short: "Screwtape", spine: "#ECEAE3", accent: "#B8955A", color: "pink", img: "assets/img/book-screwtape.jpg" },
+    { title: "The Brothers Karamazov", by: "Fyodor Dostoevsky", short: "Brothers K.", spine: "#C99506", accent: "#C8102E", color: "blue", img: "assets/img/book-karamazov.jpg" },
+    { title: "Utopia", by: "Thomas More", short: "Utopia", spine: "#2E4144", accent: "#8DAFC0", color: "yellow", img: "assets/img/book-utopia.jpg" },
+    { title: "The Consolation of Philosophy", by: "Boethius", short: "Consolation", spine: "#6B4E2E", accent: "#C59360", color: "pink", img: "assets/img/book-consolation.jpg" }
   ],
 
   scraps: [

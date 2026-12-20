@@ -2183,3 +2183,11 @@ body.motion-off .title.is-in, body.motion-off .hero * {
 .cover::after{content:"";position:absolute;z-index:2;top:0;bottom:0;left:0;width:14px;pointer-events:none;
   background:linear-gradient(90deg,rgba(0,0,0,.45) 0,rgba(0,0,0,.15) 3px,rgba(255,255,255,.28) 5px,rgba(0,0,0,.22) 7px,rgba(0,0,0,.06) 10px,transparent 14px)}
 .shelf{padding-top:30px;padding-bottom:44px}
+
+/* picked book: 3D thickness — spine on the bottom-left, page edges on the top-right */
+.cover.is-on{box-shadow:1px -1px 0 #f3ecdc, 2px -2px 0 #d8ccb0, 3px -3px 0 #f3ecdc, 4px -4px 0 #d8ccb0, 5px -5px 0 #f3ecdc, 6px -6px 0 #d8ccb0, -1px 1px 0 var(--spine,#ECEAE3), -2px 2px 0 var(--spine,#ECEAE3), -3px 3px 0 var(--spine,#ECEAE3), -4px 4px 0 var(--spine,#ECEAE3), -5px 5px 0 var(--spine,#ECEAE3), -6px 6px 0 var(--spine,#ECEAE3), -7px 7px 0 var(--spine,#ECEAE3), -8px 8px 0 var(--spine,#ECEAE3), -9px 9px 0 rgba(255,255,255,.25)}
+.cover:focus-visible{outline:none}
+.cover:focus-visible:not(.is-on){transform:translateY(-6px)}
+/* ribbon swings to the right on the picked book */
+.cover::before{transform-origin:top center;transition:height .35s cubic-bezier(.2,.8,.2,1),transform .45s cubic-bezier(.2,.8,.2,1)}
+.cover.is-on::before{transform:rotate(-16deg)}

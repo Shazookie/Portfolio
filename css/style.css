@@ -2200,4 +2200,4 @@ body.motion-off .title.is-in, body.motion-off .hero * {
   mask-image:conic-gradient(from var(--wear-rot,20deg),#000 0deg,rgba(0,0,0,.35) 70deg,#000 140deg,rgba(0,0,0,.25) 210deg,#000 280deg,rgba(0,0,0,.5) 330deg,#000 360deg)}
 .sleeve__face::after{opacity:var(--wear,.8)}
 /* picked book: ribbon also slides right, and hangs a bit shorter */
-.cover.is-on::before{height:28px;transform:translateX(28px) skewX(12deg)}
+.cover.is-on::before{height:28px;transform:translateX(50px) skewX(12deg)}

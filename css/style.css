@@ -2233,12 +2233,22 @@ body.motion-off .title.is-in, body.motion-off .hero * {
   .tline__item::before{left:-34px;top:2px}
 }
 
-/* Brick Veteran: render-to-real rows, build video, instruction sheet */
-.bvgal--sq .bvgal__item .shot.has-img{aspect-ratio:1/1;background:#fff}
-.bvgal--3{grid-template-columns:repeat(3,1fr)}
-@media (max-width:600px){.bvgal--3{grid-template-columns:1fr}}
+/* Brick Veteran: build video, instruction sheet */
 .bvvid{max-width:720px;width:100%;margin:0 auto}
 .bvvid .shot.has-img{aspect-ratio:auto;background:#e9e9e9}
 .bvvid video{display:block;width:100%;height:auto}
 .bvsheet{display:block;aspect-ratio:auto !important;background:#fff}
 .bvsheet img{display:block;width:100%;height:auto;object-fit:contain}
+
+/* Brick Veteran kit switcher: pick a kit, then flip between render and real */
+.kitsw{display:flex;flex-direction:column;gap:12px;max-width:760px;width:100%;margin:0 auto}
+.kitsw__stage{position:relative;aspect-ratio:4/3;background:#fff;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);overflow:hidden}
+.kitsw__stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .35s ease}
+.kitsw__stage img[src*="bv-rp"],.kitsw__stage img[src*="bv-ch"]{object-fit:cover}
+.kitsw__stage img.is-on{opacity:1}
+.kitsw__views{display:flex;gap:0;margin-top:12px;width:max-content;border:2px solid var(--ink)}
+.kitsw__views button{font:700 13px/1 "Space Mono",ui-monospace,monospace;padding:8px 12px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.kitsw__views button+button{border-left:2px solid var(--ink)}
+.kitsw__views button.is-on{background:var(--yellow);color:#17162B}
+.motion-off .kitsw__stage img{transition:none}
+.bvhero img{object-fit:contain;background:#fff}

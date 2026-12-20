@@ -196,6 +196,21 @@
     .observe($('#caseStudyMop'), { attributes: true, attributeFilter: ['hidden'] });
   $('#mopNext').onclick = () => { closeLayer(); setTimeout(() => openProject('bv', $('.pcard[data-id="bv"]')), 50); };
   $('#csNext').onclick = () => { closeLayer(); setTimeout(() => openProject('ieee', $('.pcard[data-id="ieee"]')), 50); };
+  // Brick Veteran kit switcher: tabs pick the kit, the small buttons flip render/real
+  const kitCap = $('.kitsw__cap');
+  const showView = (panel, view) => {
+    $$('.kitsw__stage img', panel).forEach(im => im.classList.toggle('is-on', im.dataset.view === view));
+    $$('.kitsw__views button', panel).forEach(b => { const on = b.dataset.view === view; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on); });
+    kitCap.textContent = $(`.kitsw__stage img[data-view="${view}"]`, panel).dataset.cap;
+  };
+  $$('.kitsw__panel').forEach(panel => $$('.kitsw__views button', panel).forEach(b => b.onclick = () => showView(panel, b.dataset.view)));
+  $$('.kitsw__tabs .chip').forEach(t => t.onclick = () => {
+    $$('.kitsw__tabs .chip').forEach(x => { const on = x === t; x.classList.toggle('is-on', on); x.setAttribute('aria-selected', on); });
+    $$('.kitsw__panel').forEach(panel => {
+      panel.hidden = panel.dataset.kit !== t.dataset.kit;
+      if (!panel.hidden) showView(panel, $('.kitsw__views button.is-on', panel).dataset.view);
+    });
+  });
   $('#compareRange').addEventListener('input', e => $('#compare').style.setProperty('--reveal', e.target.value + '%'));
 
   // ---------- Blog ----------

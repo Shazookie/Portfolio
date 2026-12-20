@@ -60,7 +60,7 @@ window.SITE = {
       blurb: "Brick Veteran makes LEGO replicas of military jets, choppers and tanks. I designed two kits of my own there, start to finish.",
       summary: "Brick Veteran makes high-quality LEGO replicas of military equipment: jets, planes, choppers and tanks. My time there taught me Studio and Part Designer and gave me a passion for designing. With my boss's permission, I took on a passion project: small replicas of one of my favorite albums and one of my favorite churches, the Kartause. I did it all, from the design and instructions to ordering the parts, getting the graphics, helping print the parts, and bagging.",
       stack: ["Studio", "Part Designer", "Instructions", "Sourcing"], role: "Production Associate · kit designer", caseStudy: "caseStudyBv", storyLabel: "see the full build →",
-      gallery: [{ src: "assets/img/bv-rp1.jpg", alt: "The Happy Fits record player" }, { src: "assets/img/bv-ch2.jpg", alt: "The Kartause build" }, { src: "assets/img/bv-kits.jpg", alt: "Both kits bagged with instructions" }],
+      gallery: [{ src: "assets/img/bv-render-rp-final.jpg", alt: "Render of The Happy Fits record player kit" }, { src: "assets/img/bv-ch2.jpg", alt: "The real Kartause kit" }, { src: "assets/img/bv-kits.jpg", alt: "Both kits bagged with instructions" }],
       links: [] },
     { id: "site", title: "This Site", status: "progress", year: "2026", shot: "this page!", tint: "pink",
       blurb: "Built with Claude as my coding partner. I directed the design and content.",

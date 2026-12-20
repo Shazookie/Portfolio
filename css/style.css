@@ -2201,3 +2201,15 @@ body.motion-off .title.is-in, body.motion-off .hero * {
 .sleeve__face::after{opacity:var(--wear,.8)}
 /* picked book: ribbon also slides right, and hangs a bit shorter */
 .cover.is-on::before{height:28px;transform:translateX(50px) skewX(12deg)}
+
+/* Mop Mania playable frame */
+.gameframe{position:relative;aspect-ratio:16/10;background:#000;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);overflow:hidden}
+.gameframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.gameframe__start{position:absolute;inset:0;border:0;padding:0;background:#000;cursor:pointer;display:grid;place-items:center}
+.gameframe__start img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:.55;transition:opacity .2s}
+.gameframe__start:hover img,.gameframe__start:focus-visible img{opacity:.8}
+.gameframe__start .btn{position:relative;font-size:1.1rem}
+.gameframe.is-on .gameframe__start{display:none}
+.gameframe__note{margin-top:-12px;font-size:.9rem}
+@media (max-width:600px){.gameframe{aspect-ratio:3/4}}
+.bvgal--169 .bvgal__item .shot.has-img{aspect-ratio:16/9}

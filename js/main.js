@@ -175,6 +175,12 @@
     openLayer($('#projModal'), from);
   }
   $('#bvNext').onclick = () => { closeLayer(); setTimeout(() => { const s = $('#caseStudy'); openLayer(s, $('.pcard[data-id="honey"]')); s.scrollTop = 0; }, 50); };
+  // Mop Mania: load the game only when asked, unload it when the page closes
+  const mopFrame = $('#mopGame iframe');
+  $('#mopStart').onclick = () => { mopFrame.src = mopFrame.dataset.src; $('#mopGame').classList.add('is-on'); setTimeout(() => mopFrame.focus(), 300); };
+  new MutationObserver(() => { if ($('#caseStudyMop').hidden && mopFrame.src) { mopFrame.removeAttribute('src'); $('#mopGame').classList.remove('is-on'); } })
+    .observe($('#caseStudyMop'), { attributes: true, attributeFilter: ['hidden'] });
+  $('#mopNext').onclick = () => { closeLayer(); setTimeout(() => openProject('bv', $('.pcard[data-id="bv"]')), 50); };
   $('#csNext').onclick = () => { closeLayer(); setTimeout(() => openProject('ieee', $('.pcard[data-id="ieee"]')), 50); };
   $('#compareRange').addEventListener('input', e => $('#compare').style.setProperty('--reveal', e.target.value + '%'));
 

@@ -102,7 +102,7 @@ window.SITE = {
 
   books: [
     { title: "Don Quixote", by: "Miguel de Cervantes", short: "Quixote", color: "blue", img: "assets/img/book-quixote.jpg" },
-    { title: "The Screwtape Letters", by: "C.S. Lewis", short: "Screwtape", color: "pink" },
+    { title: "The Screwtape Letters", by: "C.S. Lewis", short: "Screwtape", color: "pink", img: "assets/img/book-screwtape.jpg" },
     { title: "The Brothers Karamazov", by: "Fyodor Dostoevsky", short: "Brothers K.", color: "blue", img: "assets/img/book-karamazov.jpg" },
     { title: "Utopia", by: "Thomas More", short: "Utopia", color: "yellow", img: "assets/img/book-utopia.jpg" },
     { title: "The Consolation of Philosophy", by: "Boethius", short: "Consolation", color: "pink", img: "assets/img/book-consolation.jpg" }

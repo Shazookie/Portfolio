@@ -2161,3 +2161,11 @@ body.motion-off .title.is-in, body.motion-off .hero * {
 .crate{gap:84px}
 .sleeve__disc{border:2px solid #8a8aa0}
 .sleeve.is-on .sleeve__disc{left:92px}
+
+.crate{gap:44px}
+.sleeve{--label:#FF48B0}
+.sleeve--yellow{--label:#FFE800}.sleeve--blue{--label:#8FD0FF}.sleeve--pink{--label:#FF8FCF}
+.sleeve__disc{background:radial-gradient(circle,#17162B 0 2.5%,var(--label) 3% 13%,#17162B 14% 15%,#222 16% 100%)}
+.sleeve.is-on .sleeve__disc{left:84px}
+.sleeve.is-on{z-index:2}
+.sleeve.is-on .sleeve__disc{left:104px}

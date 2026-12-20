@@ -91,9 +91,17 @@ window.SITE = {
 
   photos: [{ src: "assets/img/portrait.jpg", alt: "Seamus smiling outdoors at dusk" }, "[racing the steeple]", "[Gaming, Austria]", "[XC team photo]"],
 
+  albums: [
+    { title: "What Could Be Better", by: "The Happy Fits", color: "yellow" },
+    { title: "Now, Not Yet", by: "half•alive", color: "blue" },
+    { title: "Vampire Weekend", by: "Vampire Weekend", color: "pink" },
+    { title: "When We Were Friends", by: "The Backseat Lovers", color: "yellow" },
+    { title: "Marvin's Marvelous Mechanical Museum", by: "Tally Hall", color: "blue" }
+  ],
+
   books: [
     { title: "Don Quixote", by: "Miguel de Cervantes", short: "Quixote", color: "blue", img: "assets/img/book-quixote.jpg" },
-    { title: "The Screwtape Letters", by: "C.S. Lewis", short: "Screwtape", color: "pink", img: "assets/img/book-screwtape.jpg" },
+    { title: "The Screwtape Letters", by: "C.S. Lewis", short: "Screwtape", color: "pink" },
     { title: "The Brothers Karamazov", by: "Fyodor Dostoevsky", short: "Brothers K.", color: "blue", img: "assets/img/book-karamazov.jpg" },
     { title: "Utopia", by: "Thomas More", short: "Utopia", color: "yellow", img: "assets/img/book-utopia.jpg" },
     { title: "The Consolation of Philosophy", by: "Boethius", short: "Consolation", color: "pink", img: "assets/img/book-consolation.jpg" }

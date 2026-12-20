@@ -93,6 +93,16 @@
   $$('.cover').forEach(c => c.onclick = () => setBook(+c.dataset.i));
   setBook(0);
 
+  // Record crate
+  $('#crate').innerHTML = S.albums.map((a, i) => `<button class="sleeve" data-i="${i}" aria-label="${esc(a.title)} by ${esc(a.by)}"><span class="sleeve__disc" aria-hidden="true"></span><span class="sleeve__face dots-${a.color}"><span class="sleeve__title">${esc(a.title)}</span><span class="sleeve__by">${esc(a.by)}</span></span></button>`).join('');
+  const setAlbum = n => {
+    $$('.sleeve').forEach((s, i) => { s.classList.toggle('is-on', i === n); s.setAttribute('aria-pressed', i === n); });
+    const a = S.albums[n];
+    $('#crateNow').innerHTML = `now spinning: <strong>${esc(a.title)}</strong> · ${esc(a.by)} <span class="muted">· ${n + 1} of ${S.albums.length}</span>`;
+  };
+  $$('.sleeve').forEach(s => s.onclick = () => setAlbum(+s.dataset.i));
+  setAlbum(0);
+
   // Scrapbook + lightbox
   $('#scraps').innerHTML = S.scraps.map((s, i) => `
     <button class="snap" data-i="${i}" style="--r:${rot(i)}deg" aria-label="Enlarge ${esc(s.label)}">

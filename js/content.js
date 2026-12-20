@@ -92,12 +92,12 @@ window.SITE = {
   photos: [{ src: "assets/img/portrait.jpg", alt: "Seamus smiling outdoors at dusk" }, "[racing the steeple]", "[Gaming, Austria]", "[XC team photo]"],
 
   albums: [
-    { title: "What Could Be Better", by: "The Happy Fits", label: "#F7A56D", color: "yellow", img: "assets/img/album-happyfits.jpg" },
-    { title: "Now, Not Yet", by: "half•alive", label: "#E35434", color: "blue", img: "assets/img/album-halfalive.jpg" },
-    { title: "Vampire Weekend", by: "Vampire Weekend", label: "#CE7D5F", color: "pink", img: "assets/img/album-vampire.jpg" },
-    { title: "When We Were Friends", by: "The Backseat Lovers", label: "#CAC4AC", color: "yellow", img: "assets/img/album-backseat.jpg" },
-    { title: "Marvin's Marvelous Mechanical Museum", by: "Tally Hall", label: "#BEC2C3", color: "blue", img: "assets/img/album-tally.jpg" },
-    { title: "Cleopatra", by: "The Lumineers", label: "#B8B8B8", color: "pink", img: "assets/img/album-cleopatra.jpg" }
+    { title: "What Could Be Better", by: "The Happy Fits", label: "#2F7DD3", color: "yellow", img: "assets/img/album-happyfits.jpg" },
+    { title: "Now, Not Yet", by: "half•alive", label: "#FB8422", color: "blue", img: "assets/img/album-halfalive.jpg" },
+    { title: "Vampire Weekend", by: "Vampire Weekend", label: "#D59087", color: "pink", img: "assets/img/album-vampire.jpg" },
+    { title: "When We Were Friends", by: "The Backseat Lovers", label: "#6B8A4E", color: "yellow", img: "assets/img/album-backseat.jpg" },
+    { title: "Marvin's Marvelous Mechanical Museum", by: "Tally Hall", label: "#DB1B3C", color: "blue", img: "assets/img/album-tally.jpg" },
+    { title: "Cleopatra", by: "The Lumineers", label: "#E4DED0", color: "pink", img: "assets/img/album-cleopatra.jpg" }
   ],
 
   books: [

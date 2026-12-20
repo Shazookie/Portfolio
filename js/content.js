@@ -92,11 +92,11 @@ window.SITE = {
   photos: [{ src: "assets/img/portrait.jpg", alt: "Seamus smiling outdoors at dusk" }, "[racing the steeple]", "[Gaming, Austria]", "[XC team photo]"],
 
   books: [
-    { title: "The Brothers Karamazov", by: "Fyodor Dostoevsky", short: "Brothers K.", color: "blue", img: "assets/img/book-karamazov.jpg" },
-    { title: "Crime and Punishment", by: "Fyodor Dostoevsky", short: "Crime & Pun.", color: "pink", img: "assets/img/book-crime.jpg" },
-    { title: "Apologia Pro Vita Sua", by: "John Henry Newman", short: "Apologia", color: "yellow", img: "assets/img/book-apologia.jpg" },
     { title: "Don Quixote", by: "Miguel de Cervantes", short: "Quixote", color: "blue", img: "assets/img/book-quixote.jpg" },
-    { title: "The Screwtape Letters", by: "C.S. Lewis", short: "Screwtape", color: "pink" }
+    { title: "The Screwtape Letters", by: "C.S. Lewis", short: "Screwtape", color: "pink" },
+    { title: "The Brothers Karamazov", by: "Fyodor Dostoevsky", short: "Brothers K.", color: "blue", img: "assets/img/book-karamazov.jpg" },
+    { title: "Utopia", by: "Thomas More", short: "Utopia", color: "yellow", img: "assets/img/book-utopia.jpg" },
+    { title: "The Consolation of Philosophy", by: "Boethius", short: "Consolation", color: "pink", img: "assets/img/book-consolation.jpg" }
   ],
 
   scraps: [

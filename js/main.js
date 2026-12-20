@@ -227,7 +227,17 @@
   kitStage.addEventListener('mouseenter', () => kitHover = true);
   kitStage.addEventListener('mouseleave', () => kitHover = false);
   kitRestart();
-  $('#compareRange').addEventListener('input', e => $('#compare').style.setProperty('--reveal', e.target.value + '%'));
+  {
+    const box = $('#compare'), rng = $('#compareRange');
+    let drag = false;
+    const set = v => { v = Math.max(0, Math.min(100, v)); rng.value = v; box.style.setProperty('--reveal', v + '%'); };
+    const fromX = x => { const r = box.getBoundingClientRect(); set((x - r.left) / r.width * 100); };
+    rng.addEventListener('input', () => set(+rng.value));
+    box.addEventListener('pointerdown', e => { if (e.button) return; drag = true; try { box.setPointerCapture(e.pointerId); } catch (_) {} box.classList.add('is-dragging'); fromX(e.clientX); });
+    box.addEventListener('pointermove', e => { if (drag) fromX(e.clientX); });
+    const end = () => { drag = false; box.classList.remove('is-dragging'); };
+    box.addEventListener('pointerup', end); box.addEventListener('pointercancel', end);
+  }
 
   // ---------- Blog ----------
   let bTag = 'all', bQuery = '';

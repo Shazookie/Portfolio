@@ -1865,6 +1865,10 @@ body.is-locked {
 .compare {
   position: relative;
   aspect-ratio: 16/8;
+  cursor: ew-resize;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
   border: 3px solid var(--ink);
   overflow: hidden;
 }
@@ -1914,6 +1918,32 @@ body.is-locked {
   text-transform: uppercase;
   color: var(--ink);
 }
+.compare img { pointer-events: none; -webkit-user-drag: none; }
+.compare__line { overflow: visible; }
+.compare .compare__knob {
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 44px; height: 44px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #FF48B0;
+  border: 3px solid var(--ink);
+  box-shadow: 0 2px 8px rgba(0,0,0,.35);
+  padding: 0 !important;
+  transition: transform .15s;
+}
+.compare__knob::before, .compare__knob::after {
+  content: ""; position: absolute; top: 50%; margin-top: -6px;
+  border: 6px solid transparent;
+}
+.compare__knob::before { left: 4px; border-right: 8px solid #fff; border-left: 0; }
+.compare__knob::after { right: 4px; border-left: 8px solid #fff; border-right: 0; }
+.compare.is-dragging .compare__knob, .compare:hover .compare__knob { transform: translate(-50%, -50%) scale(1.1); }
+.compare__range {
+  position: absolute; width: 1px; height: 1px; margin: -1px;
+  opacity: 0; overflow: hidden; clip: rect(0 0 0 0); pointer-events: none;
+}
+.compare:has(.compare__range:focus-visible) { outline: 3px solid #FF48B0; outline-offset: 3px; }
 .range input {
   accent-color: #FF48B0;
   width: 100%;

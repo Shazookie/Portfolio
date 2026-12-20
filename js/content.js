@@ -13,12 +13,12 @@ window.SITE = {
 
   jobs: [
     { title: "ITS Helpdesk Technician", org: "Dynamic Campus · Steubenville, OH", dates: "Sep 2025 – present",
-      desc: "Hardware, software and network support for students and staff across campus, and explaining the fix so it sticks. [Add a number: tickets per week or users supported.]",
+      desc: "Hardware, software and network support for students and staff across campus, and explaining the fix so it sticks. I handle 5–10 tickets a shift, and anything I can't fix I document in TOPdesk for the full-time staff.",
       tags: ["TOPdesk", "Troubleshooting", "Windows & macOS", "Customer support"] },
-    { title: "Assistant PM & Front-end Dev", org: "Honey Tracker capstone · Franciscan", dates: "[2026 – 2027]",
+    { title: "Assistant PM & Front-end Dev", org: "Honey Tracker capstone · Franciscan", dates: "Aug 2026 – May 2027",
       desc: "Run weekly scrums in Jira and back up the team lead. Built 11 of the app's 17 pages and most of its look and feel.",
       tags: ["Jira", "Scrum", "HTML/SCSS", "Bootstrap", "Leaflet"] },
-    { title: "Undergraduate Researcher", org: "Franciscan University · with Dr. Tyler Brown", dates: "[dates]",
+    { title: "Undergraduate Researcher", org: "Franciscan University · with Dr. Tyler Brown", dates: "Fall 2025 – 2026",
       desc: "Co-authored a published IEEE FIE 2026 paper on deadline extensions in CS courses. Chose which correlations to test and wrote the R analysis with Josh Fouch.",
       tags: ["R", "Statistics", "Research"] },
     { title: "Manufacturing Worker", org: "Brick Veteran · Wauwatosa, WI", dates: "Summers 2025–2026",

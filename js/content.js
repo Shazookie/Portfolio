@@ -96,7 +96,7 @@ window.SITE = {
     { title: "Crime and Punishment", by: "Fyodor Dostoevsky", short: "Crime & Pun.", color: "pink", img: "assets/img/book-crime.jpg" },
     { title: "Apologia Pro Vita Sua", by: "John Henry Newman", short: "Apologia", color: "yellow", img: "assets/img/book-apologia.jpg" },
     { title: "Don Quixote", by: "Miguel de Cervantes", short: "Quixote", color: "blue", img: "assets/img/book-quixote.jpg" },
-    { title: "[another favorite]", by: "[author]", short: "[book]", color: "pink" }
+    { title: "The Screwtape Letters", by: "C.S. Lewis", short: "Screwtape", color: "pink" }
   ],
 
   scraps: [

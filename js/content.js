@@ -21,9 +21,9 @@ window.SITE = {
     { title: "Undergraduate Researcher", org: "Franciscan University · with Dr. Tyler Brown", dates: "[dates]",
       desc: "Co-authored a published IEEE FIE 2026 paper on deadline extensions in CS courses. Chose which correlations to test and wrote the R analysis with Josh Fouch.",
       tags: ["R", "Statistics", "Research"] },
-    { title: "[Role title]", org: "Brick Veteran · Wauwatosa, WI", dates: "Summers [years]",
-      desc: "Sort and pack parts for premium military brick-model kits, assembled in-house and sold on Shopify. [Add a number: kits packed, error rate, etc.]",
-      tags: ["Operations", "Quality control", "Shopify"] },
+    { title: "Manufacturing Worker", org: "Brick Veteran · Wauwatosa, WI", dates: "Summers 2025–2026",
+      desc: "Sorted and packed parts for Brick Veteran's LEGO replicas of military jets, choppers and tanks. Learned Studio and Part Designer there, and with my boss's permission designed two kits of my own, from design and instructions to ordering parts and bagging.",
+      tags: ["Operations", "Studio", "Part Designer"] },
     { title: "Team Captain", org: "Franciscan Cross Country · NCAA D3", dates: "[2025 – present]",
       desc: "Captain for two years: lead early practices, mentor younger runners, and keep the team pointed at a PAC title. School record holder in the 3000m steeplechase (9:42).",
       tags: ["Leadership", "Mentoring"] }

@@ -9,7 +9,7 @@ window.SITE = {
   resumePdf: "#",          // e.g. "assets/Seamus-Sommers-Resume.pdf"
   resumeUpdated: "[Nov 2026]",
 
-  marquee: ["HTML", "SCSS", "JavaScript", "R", "Bootstrap", "Leaflet", "Jira", "Scrum", "IT support"],
+  marquee: ["HTML", "SCSS", "JavaScript", "C++", "R", "Bootstrap", "Leaflet", "Git", "AWS", "Jira", "Scrum", "IT support"],
 
   jobs: [
     { title: "ITS Helpdesk Technician", org: "Dynamic Campus · Steubenville, OH", dates: "Sep 2025 – present",

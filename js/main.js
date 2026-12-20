@@ -82,26 +82,32 @@
   setPhoto(0);
 
   // Bookshelf
-  let book = 0;
+  let book = -1;
+  const bookHint = '<span class="muted">pick a book to see what it is</span>';
   $('#shelf').innerHTML = S.books.map((b, i) => `<button class="cover cover--${b.color}${b.img ? ' has-img' : ''}" data-i="${i}" aria-label="${esc(b.title)} by ${esc(b.by)}">${b.img ? `<img src="${esc(b.img)}" alt="" loading="lazy">` : `<span>${esc(b.short)}</span>`}</button>`).join('');
   const setBook = n => {
+    if (n === book) n = -1; // pressing the open book again puts it back
     book = n;
     $$('.cover').forEach((c, i) => { c.classList.toggle('is-on', i === n); c.setAttribute('aria-pressed', i === n); });
     const b = S.books[n];
-    $('#shelfNow').innerHTML = `<strong>${esc(b.title)}</strong> · ${esc(b.by)} <span class="muted">· ${n + 1} of ${S.books.length}</span>`;
+    $('#shelfNow').innerHTML = b ? `<strong>${esc(b.title)}</strong> · ${esc(b.by)} <span class="muted">· ${n + 1} of ${S.books.length}</span>` : bookHint;
   };
   $$('.cover').forEach(c => c.onclick = () => setBook(+c.dataset.i));
-  $('#shelfNow').innerHTML = '<span class="muted">pick a book to see what it is</span>';
+  $('#shelfNow').innerHTML = bookHint;
 
   // Record crate
   $('#crate').innerHTML = S.albums.map((a, i) => `<button class="sleeve sleeve--${a.color}" data-i="${i}"${a.label ? ` style="--label:${esc(a.label)}"` : ''} aria-label="${esc(a.title)} by ${esc(a.by)}"><span class="sleeve__disc" aria-hidden="true"></span>${a.img ? `<span class="sleeve__face has-img"><img src="${esc(a.img)}" alt="" loading="lazy"></span>` : `<span class="sleeve__face dots-${a.color}"><span class="sleeve__title">${esc(a.title)}</span><span class="sleeve__by">${esc(a.by)}</span></span>`}</button>`).join('');
+  let album = -1;
+  const albumHint = '<span class="muted">pick a record to spin it</span>';
   const setAlbum = n => {
+    if (n === album) n = -1; // pressing the spinning record again stops it
+    album = n;
     $$('.sleeve').forEach((s, i) => { s.classList.toggle('is-on', i === n); s.setAttribute('aria-pressed', i === n); });
     const a = S.albums[n];
-    $('#crateNow').innerHTML = `now spinning: <strong>${esc(a.title)}</strong> · ${esc(a.by)} <span class="muted">· ${n + 1} of ${S.albums.length}</span>`;
+    $('#crateNow').innerHTML = a ? `now spinning: <strong>${esc(a.title)}</strong> · ${esc(a.by)} <span class="muted">· ${n + 1} of ${S.albums.length}</span>` : albumHint;
   };
   $$('.sleeve').forEach(s => s.onclick = () => setAlbum(+s.dataset.i));
-  $('#crateNow').innerHTML = '<span class="muted">pick a record to spin it</span>';
+  $('#crateNow').innerHTML = albumHint;
 
   // Scrapbook + lightbox
   $('#scraps').innerHTML = S.scraps.map((s, i) => `

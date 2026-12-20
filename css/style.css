@@ -2273,3 +2273,5 @@ body.motion-off .title.is-in, body.motion-off .hero * {
 .insrow .bvvid .shot.has-img{aspect-ratio:4/3;overflow:hidden}
 .insrow .bvvid video{width:100%;height:100%;object-fit:cover}
 @media (max-width:700px){.insrow{grid-template-columns:1fr}}
+.bvbagged{max-width:560px;width:100%;margin:8px auto 0}
+.bvbagged .shot__cap{text-align:center}
